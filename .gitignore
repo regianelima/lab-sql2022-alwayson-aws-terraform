@@ -1,0 +1,30 @@
+# Terraform local cache, state e variáveis com segredos (NUNCA versionar)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+!terraform.tfvars.example
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Arquivos de ambiente, chaves e credenciais
+*.env
+*.env.local
+*.pem
+*.key
+*.pfx
+*.p12
+*.ppk
+*.pub
+credentials*.json
+*secret*
+
+# Temporários e sistema
+*.log
+.DS_Store
+Thumbs.db

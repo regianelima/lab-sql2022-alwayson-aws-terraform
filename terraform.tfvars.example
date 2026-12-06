@@ -1,0 +1,7 @@
+# Copie este arquivo para terraform.tfvars (ignorado pelo Git) e preencha seus valores locais.
+aws_region        = "us-east-1"
+allowed_rdp_cidr  = "SEU_IP_PUBLICO/32"
+admin_username    = "sqladmin"
+admin_password    = "TROQUE_POR_SENHA_FORTE_EX_Sql!Aws2026#9a"
+sql_sa_password   = "TROQUE_POR_SENHA_FORTE_EX_Sa!Aws2026#9b"
+sql_cert_password = "TROQUE_POR_SENHA_FORTE_EX_Cert!Aws2026#9c"
